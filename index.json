@@ -1,4 +1,4 @@
-{"schema_version":1,"updated":"2026-11-29T21:33:44.387Z","presets":[
+{"schema_version":1,"updated":"2026-11-29T21:35:40.009Z","presets":[
 {"slug":"2-column-blackberry","name":"2 column blackberry","author":"cobdequiapo","description":"symbols","added":"2026-05-22T08:03:36+01:00","preset_url":"presets/2-column-blackberry.lua"},
 {"slug":"2-row-header","name":"2-row~header","author":"phyvealive","description":"Header 1~Time, Title, Author, battery. Header 2~Day, 3 layer chapter display, pages, WiFi.","added":"2026-06-28T08:40:53+01:00","preset_url":"presets/2-row-header.lua"},
 {"slug":"2-row-titlebar","name":"2-row~titlebar","author":"phyvealive","description":"Header 1~Time, Title, Author, battery. Header 2~Day, 3 layer chapter display, pages, WiFi.","added":"2026-06-25T12:51:07+01:00","preset_url":"presets/2-row-titlebar.lua"},
@@ -133,6 +133,7 @@
 {"slug":"kindle-style-pages","name":"Kindle Style (Pages)","author":"ZimpleDumpling","description":"Bottom left: page(s) left in chapter; Bottom right: pages read of total pages","added":"2026-07-18T19:00:11+01:00","preset_url":"presets/kindle-style-pages.lua"},
 {"slug":"kitty-preset","name":"Kitty preset","author":"Kitty","description":"Simple preset w.o symbols for Kobo Clara","added":"2026-07-24T21:56:46+01:00","preset_url":"presets/kitty-preset.lua"},
 {"slug":"kobo-dupe","name":"Kobo Dupe","author":"jayqism","description":"Dupe of Kobo’s layout with minimal additional information.","added":"2026-07-12T22:04:12+01:00","preset_url":"presets/kobo-dupe.lua"},
+{"slug":"kobo-inspired","name":"kobo inspired","author":"river","description":"kobo inspired progress bar with chapter and page count.","added":"2026-11-29T21:35:27Z","preset_url":"presets/kobo-inspired.lua"},
 {"slug":"kobo-like-stats","name":"kobo like stats","author":"meli","description":"kobo reading stats. You can read along as if you were using the kobo's interface","added":"2026-08-18T23:29:30+01:00","preset_url":"presets/kobo-like-stats.lua"},
 {"slug":"kobo-like-with-time-progress","name":"Kobo like with time progress","author":"Koitma","description":"Kobo inspired with progress bars and time left tokens","added":"2026-07-06T12:59:25+01:00","preset_url":"presets/kobo-like-with-time-progress.lua"},
 {"slug":"kobo-like","name":"Kobo Like","author":"Orange","description":"Stock Kobo inspired with time display and other hidden tokens.","added":"2026-04-20T07:23:44+01:00","preset_url":"presets/kobo-like.lua"},

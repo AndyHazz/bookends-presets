@@ -1,5 +1,6 @@
 -- Bookends preset: Compact Session and Book View
 return {
+    px_scale = 1.4,
     author = "Nico",
     defaults = {
         font_scale = 100,

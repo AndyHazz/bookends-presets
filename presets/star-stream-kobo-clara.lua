@@ -1,5 +1,6 @@
 -- Bookends preset: Star Stream Kobo Clara
 return {
+    px_scale = 1.8,
     author = "E.e.",
     defaults = {
         font_scale = 92,

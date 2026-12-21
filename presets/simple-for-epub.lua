@@ -1,5 +1,6 @@
 -- Bookends preset: Simple for EPUB
 return {
+    px_scale = 1.8,
     author = "fal",
     defaults = {
         font_scale = 100,

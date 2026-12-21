@@ -1,5 +1,6 @@
 -- Bookends preset: info
 return {
+    px_scale = 1.8,
     author = "qadrilateral",
     defaults = {
         font_scale = 100,

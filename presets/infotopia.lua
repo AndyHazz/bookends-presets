@@ -1,5 +1,6 @@
 -- Bookends preset: Infotopia
 return {
+    px_scale = 1.667,
     author = "Knet",
     bar_colors = {
         bg = 204,

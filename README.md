@@ -62,6 +62,7 @@ Presets are Lua files that return a single table. The plugin parses them in a sa
 | `defaults` | table | Font/margin defaults overriding the user's — use sparingly |
 | `progress_bars` | table | Progress bars (see bookends README for schema) |
 | `bar_colors` | table | Custom progress bar colours |
+| `px_scale` | number | The screen scale the preset's pixel values (margins, bar sizes and offsets, nudges) were made at. Added automatically when a preset is saved or submitted; bookends rescales those values for screens of other sizes |
 
 See the plugin's [`preset_manager.lua`](https://github.com/AndyHazz/bookends.koplugin/blob/master/preset_manager.lua) `validatePreset` function for the full schema — it's what actually parses your file.
 

@@ -1,5 +1,6 @@
 -- Bookends preset: TMI
 return {
+    px_scale = 1.733,
     author = "Classic_Platypus",
     defaults = {
         font_scale = 90,

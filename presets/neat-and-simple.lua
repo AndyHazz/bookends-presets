@@ -1,5 +1,6 @@
 -- Bookends preset: Neat and Simple
 return {
+    px_scale = 1.6,
     author = "Nonautomaton",
     background_color_top = {
         grey = 255,

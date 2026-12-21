@@ -1,5 +1,6 @@
 -- Bookends preset: Kitty preset
 return {
+    px_scale = 2.8,
     author = "Kitty",
     defaults = {
         font_scale = 100,

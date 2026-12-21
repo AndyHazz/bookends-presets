@@ -1,5 +1,6 @@
 -- Bookends preset: Fal's epub
 return {
+    px_scale = 1.933,
     author = "fal",
     defaults = {
         font_scale = 100,

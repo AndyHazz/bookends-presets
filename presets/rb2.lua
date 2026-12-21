@@ -1,5 +1,6 @@
 -- Bookends preset: rb2
 return {
+    px_scale = 1.933,
     author = "rb",
     background_color = {
         grey = 252,

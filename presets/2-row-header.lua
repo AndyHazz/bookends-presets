@@ -1,5 +1,6 @@
 -- Bookends preset: 2-row~header
 return {
+    px_scale = 1.533,
     author = "phyvealive",
     defaults = {
         font_scale = 100,

@@ -1,4 +1,4 @@
-{"schema_version":1,"updated":"2026-12-24T01:25:16.664Z","presets":[
+{"schema_version":1,"updated":"2026-12-24T02:58:29.858Z","presets":[
 {"slug":"2-column-blackberry","name":"2 column blackberry","author":"cobdequiapo","description":"symbols","added":"2026-05-22T08:03:36+01:00","preset_url":"presets/2-column-blackberry.lua"},
 {"slug":"2-row-header","name":"2-row~header","author":"phyvealive","description":"Header 1~Time, Title, Author, battery. Header 2~Day, 3 layer chapter display, pages, WiFi.","added":"2026-12-21T23:19:00Z","preset_url":"presets/2-row-header.lua"},
 {"slug":"2-row-titlebar","name":"2-row~titlebar","author":"phyvealive","description":"Header 1~Time, Title, Author, battery. Header 2~Day, 3 layer chapter display, pages, WiFi.","added":"2026-06-25T12:51:07+01:00","preset_url":"presets/2-row-titlebar.lua"},
@@ -89,6 +89,7 @@
 {"slug":"dots-n-diamonds","name":"Dots n diamonds","author":"cranberryjam","description":"Small design with some decorations","added":"2026-05-13T11:24:52+01:00","preset_url":"presets/dots-n-diamonds.lua"},
 {"slug":"easy-on-the-eyes","name":"Easy on the Eyes","author":"neversaint","description":"All reading necessities in clean layout.","added":"2026-10-22T08:06:32+01:00","preset_url":"presets/easy-on-the-eyes.lua"},
 {"slug":"elegant-minimal","name":"Elegant minimal","author":"u/meowdogpewpew","description":"An elegant setup with alternating title/chapter, pages left, percentage read and time.","added":"2026-04-27T21:30:46+01:00","preset_url":"presets/elegant-minimal.lua"},
+{"slug":"elegantia","name":"Elegantia","author":"mrbohnke","description":"This is the one","added":"2026-12-24T02:58:16Z","preset_url":"presets/elegantia.lua"},
 {"slug":"emma-p-reading-experience","name":"Emma.P ~ Reading Experience","author":"Emma.P","description":"Simple Reading Experience","added":"2026-10-12T09:34:21+01:00","preset_url":"presets/emma-p-reading-experience.lua"},
 {"slug":"enough-for-a-starry-night-v2","name":"Enough for a starry night","author":"Paulikid","description":"based on \"Enough For Me\" and \"Starry night\". Chapter progress in top area","added":"2026-08-31T15:50:05+01:00","preset_url":"presets/enough-for-a-starry-night-v2.lua"},
 {"slug":"enough-for-me","name":"Enough For Me","author":"trash","description":"A clean setup with enough info for me","added":"2026-04-30T07:42:35+01:00","preset_url":"presets/enough-for-me.lua"},

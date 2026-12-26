@@ -107,7 +107,7 @@ Route A builds this entry for you. For manual PRs, match what's in your preset f
 
 - **`slug`** — lowercase, dashes, matches the filename (without `.lua`).
 - **`preset_url`** — always `presets/<slug>.lua`; relative to the repo root.
-- **`added`** — ISO-8601 date of submission; helps users see what's new.
+- **`added`** — ISO-8601 date the preset was last shared; filled in automatically, and helps users see what's new.
 
 The plugin only reads `index.json` to populate the list. The preset file itself is the source of truth for overlay content.
 

@@ -16,9 +16,9 @@ function extractField(src, field) {
     return m[1].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
 }
 
-// A shallow clone cannot see past its graft boundary, so `git log -1 -- <file>`
+// A shallow clone cannot see past its graft boundary, so `git log -- <file>`
 // reports the boundary commit for every file last touched before it. That makes
-// lastCommitDate silently wrong for a large slice of the gallery -- observed
+// sharedDate silently wrong for a large slice of the gallery -- observed
 // rewriting `added` for 39 of 170 presets to a single date, which reshuffles the
 // Newest sort -- and nothing about the output looks broken. The workflow checks
 // out with fetch-depth: 0; refuse to run anywhere that isn't equivalent.
@@ -29,7 +29,7 @@ function assertFullHistory() {
             encoding: "utf8",
         }).trim();
     } catch (_) {
-        return; // not a git checkout at all; lastCommitDate's fallback applies
+        return; // not a git checkout at all; sharedDate's fallback applies
     }
     if (shallow === "true") {
         console.error(
@@ -41,18 +41,26 @@ function assertFullHistory() {
     }
 }
 
-// Most-recent-commit-date touching a file (ISO 8601). Falls back to today.
-// Using the latest commit (not the first) means a re-submitted/updated
-// preset surfaces under "Newest" again, not just its original submission.
-function lastCommitDate(file) {
+// When a preset was last shared (ISO 8601): the latest commit that came in
+// through a pull request, "... (#123)", as every submission does. A re-shared
+// preset surfaces under "Newest" again; our own direct commits (a typo, an
+// author's name, a px_scale) do not move it. With no such commit (the first
+// ones were added by hand), the commit that added the file. Falls back to today.
+// An author's update made by hand counts when its subject starts "Update preset"
+// or "Update '<name>'".
+function sharedDate(file) {
     try {
         // execFileSync uses argv array — no shell, no injection surface.
-        const out = execFileSync(
+        const log = execFileSync(
             "git",
-            ["log", "-1", "--format=%aI", "--", file],
+            ["log", "--format=%aI%x09%s", "--", file],
             { encoding: "utf8" },
         ).trim();
-        if (out) return out;
+        if (log) {
+            const commits = log.split("\n").map((l) => l.split("\t"));
+            const shared = commits.find(([, subject]) => /\(#\d+\)\s*$|^Update (preset\b|')/.test(subject));
+            return (shared || commits[commits.length - 1])[0];
+        }
     } catch (_) {
         // ignore, fall through
     }
@@ -113,7 +121,7 @@ function main() {
             name,
             author,
             description,
-            added: lastCommitDate(full),
+            added: sharedDate(full),
             preset_url: `presets/${f}`,
         });
     }

@@ -1,5 +1,6 @@
 -- Bookends preset: Elegantia
 return {
+    px_scale = 1.263,
     author = "mrbohnke",
     defaults = {
         font_scale = 100,

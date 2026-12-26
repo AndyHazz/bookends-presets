@@ -1,4 +1,4 @@
-{"schema_version":1,"updated":"2026-12-26T04:19:56.114Z","presets":[
+{"schema_version":1,"updated":"2026-12-26T10:26:52.867Z","presets":[
 {"slug":"2-column-blackberry","name":"2 column blackberry","author":"cobdequiapo","description":"symbols","added":"2026-05-22T08:03:36+01:00","preset_url":"presets/2-column-blackberry.lua"},
 {"slug":"2-row-header","name":"2-row~header","author":"phyvealive","description":"Header 1~Time, Title, Author, battery. Header 2~Day, 3 layer chapter display, pages, WiFi.","added":"2026-12-21T23:19:00Z","preset_url":"presets/2-row-header.lua"},
 {"slug":"2-row-titlebar","name":"2-row~titlebar","author":"phyvealive","description":"Header 1~Time, Title, Author, battery. Header 2~Day, 3 layer chapter display, pages, WiFi.","added":"2026-06-25T12:51:07+01:00","preset_url":"presets/2-row-titlebar.lua"},
@@ -187,6 +187,7 @@
 {"slug":"minimal-border","name":"Minimal & Border","author":"Moon","description":"Give a border around the text with minimal infos athe bottom.","added":"2026-07-24T21:56:40+01:00","preset_url":"presets/minimal-border.lua"},
 {"slug":"minimal-but-enough","name":"Minimal, but enough","author":"Cass_ie11","description":"Like a book, but more","added":"2026-10-10T19:33:34+01:00","preset_url":"presets/minimal-but-enough.lua"},
 {"slug":"minimal-distraction","name":"minimal distraction","author":"marte","description":"title, author, progress bar, book progress and chapter progress. focus on text.","added":"2026-07-26T10:11:27+01:00","preset_url":"presets/minimal-distraction.lua"},
+{"slug":"minimal-elegant-chapter-progress","name":"Minimal elegant + chapter progress","author":"Anwen","description":"full of informations","added":"2026-12-26T10:26:36Z","preset_url":"presets/minimal-elegant-chapter-progress.lua"},
 {"slug":"minimal-kobo-inspired","name":"Minimal — Kobo inspired","author":"nono33","description":"minimal info, clean layout","added":"2026-05-18T16:28:21+01:00","preset_url":"presets/minimal-kobo-inspired.lua"},
 {"slug":"minimal-red-accents","name":"Minimal + Red Accents","author":"Sekhonrts","description":"Only essential information and little reminders","added":"2026-06-28T10:15:23+01:00","preset_url":"presets/minimal-red-accents.lua"},
 {"slug":"minimal-regular","name":"minimal (regular)","author":"smsnrm","description":"minimal","added":"2026-06-27T07:34:02+01:00","preset_url":"presets/minimal-regular.lua"},

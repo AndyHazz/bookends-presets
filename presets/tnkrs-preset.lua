@@ -1,4 +1,4 @@
--- Bookends preset: my preset
+-- Bookends preset: tnkr's preset
 return {
     author = "tnkr",
     defaults = {
@@ -12,7 +12,7 @@ return {
         truncation_priority = "center",
     },
     description = "for reading and not much else",
-    name = "my preset",
+    name = "tnkr's preset",
     positions = {
         bc = {
             line_bar_chapter_ticks = {

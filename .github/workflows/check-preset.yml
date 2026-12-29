@@ -216,6 +216,9 @@ jobs:
           fi
           gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --squash --delete-branch --match-head-commit "$HEAD_SHA"
           echo "merged=1" >> "$GITHUB_OUTPUT"
+          # the one file is "added presets/<slug>.lua", checked above
+          slug="${files#added presets/}"
+          echo "slug=${slug%.lua}" >> "$GITHUB_OUTPUT"
 
       # A merge made with this job's token doesn't fire push workflows, so
       # start the index rebuild explicitly (workflow_dispatch is the exception
@@ -232,13 +235,16 @@ jobs:
           NTFY_URL: ${{ secrets.NTFY_URL }}
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           PR_TITLE: ${{ github.event.pull_request.title }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
+          SLUG: ${{ steps.merge.outputs.slug }}
         run: |
           printf '%s' "$PR_TITLE" | tr -d '\n' | cut -c1-200 > "$RUNNER_TEMP/msg"
+          # Opens the preset in the online gallery. It is listed there once the
+          # index is rebuilt, usually within a few minutes.
+          link="https://andyhazz.github.io/bookends-docs/presets/gallery/?preset=$SLUG"
           curl -sS --fail-with-body \
             -H "Authorization: Bearer $NTFY_TOKEN" \
             -H "Title: Preset auto-merged" \
             -H "Tags: white_check_mark" \
-            -H "Click: $PR_URL" \
+            -H "Click: $link" \
             --data-binary "@$RUNNER_TEMP/msg" \
             "$NTFY_URL"
